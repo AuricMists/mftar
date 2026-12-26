@@ -1,0 +1,33 @@
+
+#
+# Use these for the gnu compiler
+#
+prefix			= /usr/local
+exec_prefix		= ${prefix}
+LIBDIR			= ${exec_prefix}/lib
+BINDIR			= ${exec_prefix}/bin
+INCLUDEDIR		= ${prefix}/include
+DATAROOTDIR		= ${prefix}/share
+MANDIR			= ${DATAROOTDIR}/man
+
+#
+# Standard gnu commands
+#
+CC				= gcc
+CFLAGS			= -g -O2 $(INCFLAGS)
+LDFLAGS			= -g
+INSTALL			= /bin/install -c
+INSTALL_DATA	= ${INSTALL} -m 644
+RANLIB			= ranlib
+AR				= ar
+#MAKEDEPEND		= mkdep -d
+MAKEDEPEND		= gcc -MM
+
+#
+# Conventional filename extensions
+#
+EXEEXT			= .exe
+
+#
+# vi: sw=4 ts=4 noexpandtab foldmethod=marker
+#

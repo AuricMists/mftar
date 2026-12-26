@@ -1,0 +1,25 @@
+#===============================================================================
+#
+# Makefile include for dependencies
+#
+# Copyright (c) 2024, Malcolm H. McLean. All rights reserved.
+#
+#===============================================================================
+#
+# History Log
+# 
+# Ver		Date		What
+# 1.1		2024-08-13	Initial version.
+#
+#===============================================================================
+# Dependency management - make this once at the start then again whenever
+# any file dependencies get changed, added or removed.
+
+depend:		.depend
+
+.depend::
+	$(MAKEDEPEND) $(CPPFLAGS) *.cpp > .depend
+
+#===============================================================================
+# vi: sw=4 ts=4 noexpandtab foldmethod=marker
+#===============================================================================

@@ -1,0 +1,15 @@
+Cockroach for this project:
+
+Status:
+IP = In Progress
+CP = Complete
+NS = Not Started
+
+St Pri Item
+IP Hi  Remove leading '/', if present
+	Problem is with links in that the link will no longer be absolute
+	so won't point to the correct target, relatively speaking.
+CP Med Check CRC figure from header
+CP Hi  When processing links, don't skip over the filesize of the target file
+	skip over the header block only (see 5-394.dsk)
+NS Low List of files to process, on the command line.
